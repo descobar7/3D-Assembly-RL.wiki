@@ -1,5 +1,5 @@
 Welcome to the 3D-Assembly-RL wiki!
 
-Following are some projects/papers in this space using RL.
+# **Following are some projects/papers in this space using RL.**
 
 https://sites.google.com/view/learning-direct-assembly
